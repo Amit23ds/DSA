@@ -1,7 +1,7 @@
 class Solution {
     public int characterReplacement(String s, int k) {
         int l=0, r=0, maxf=0, maxLen=0;
-        int hash[] = new int[26] ;
+        int hash[]=new int[26];
 
         while(r<s.length()){
             hash[s.charAt(r)-'A']++;
@@ -10,9 +10,6 @@ class Solution {
             if((r-l+1)-maxf>k){
                 hash[s.charAt(l)-'A']--;
                 maxf=0;
-                // for(int i=0;i<26;i++){
-                //     maxf=Math.max(maxf,hash[i]);
-                // }
                 l++;
             }
             if((r-l+1)-maxf <=k){
